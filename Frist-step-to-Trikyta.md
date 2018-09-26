@@ -38,3 +38,5 @@ In the case of the meta file given above "**ScriptName.lua**" going to load firs
 and then "**ScriptSubDirectory/other_script.lua**" and so on and so forth till the end of the meta file.<br />
 
 So be careful that "**ScriptName.lua**" uses function or variables that are defined in other_script.lua
+
+With that being said your ready to start coding! See you next page.
